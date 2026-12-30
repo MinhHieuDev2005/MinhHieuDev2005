@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="406" height="142" viewBox="0 0 406 142" role="img" aria-labelledby="title">
+<title id="title">Go Log Monitor · Thu thập và cảnh báo log · Go · NATS JetStream · MySQL</title>
+<defs>
+  <radialGradient id="back" cx=".14" cy=".41" r=".74" gradientTransform="translate(0 -0.49) scale(1 2.2)"><stop stop-color="#173e69"/><stop offset="1" stop-color="#0c1b31"/></radialGradient>
+  <linearGradient id="face" x1="0" y1="0" x2=".68" y2="1"><stop stop-color="#fff"/><stop offset=".47" stop-color="#81daff"/><stop offset="1" stop-color="#218cdf"/></linearGradient>
+  <linearGradient id="edge" x2=".17" y2="1"><stop stop-color="#81daff"/><stop offset=".62" stop-color="#218cdf"/><stop offset="1" stop-color="#18418d"/></linearGradient>
+  <linearGradient id="white" x2=".2" y2="1"><stop stop-color="white"/><stop offset="1" stop-color="#81daff"/></linearGradient>
+  <linearGradient id="shade"><stop stop-color="#18418d"/><stop offset="1" stop-color="#218cdf"/></linearGradient>
+  <radialGradient id="drop"><stop stop-color="#00000e" stop-opacity=".75"/><stop offset="1" stop-color="#05050f" stop-opacity="0"/></radialGradient>
+  <clipPath id="trim"><rect x="3" y="3" width="400" height="136" rx="15"/></clipPath>
+</defs>
+<style>
+ text{font-family:Arial,"Liberation Sans",sans-serif}
+ @media (prefers-reduced-motion: no-preference){
+   .shine{animation:sparkle 3.6s ease-in-out infinite alternate}
+   .signal{animation:signal 3.5s ease-in-out infinite}
+ }
+ @keyframes sparkle{from{opacity:.32}to{opacity:1}}
+ @keyframes signal{0%{stroke-dashoffset:100}50%,100%{stroke-dashoffset:0}}
+</style>
+<g clip-path="url(#trim)">
+  <rect width="406" height="142" fill="url(#back)"/>
+  <g fill="none" stroke="#81daff">
+    <circle cx="70" cy="73" r="86" opacity=".08"/>
+    <circle cx="70" cy="73" r="66" opacity=".12"/>
+    <ellipse cx="70" cy="73" rx="84" ry="29" transform="rotate(-30 70 73)" opacity=".18" stroke-dasharray="2.5 4"/>
+  </g>
+  <g fill="#81daff" class="shine">
+    <circle cx="40" cy="26" r="1.7"/><circle cx="123" cy="91" r="1.7"/><circle cx="96" cy="22" r="1"/>
+    <path d="M21 41q.6 5 5 5q-4.4.1-5 5q-.6-5-5-5q4-.1 5-5M116 26q.6 6 6 6q-5.4.1-6 6q-.6-6-6-6q5-.1 6-6M31 104q.6 5 5 5q-4.4.1-5 5q-.6-5-5-5q4-.1 5-5"/>
+  </g>
+  <ellipse cx="71" cy="117" rx="52" ry="11" fill="url(#drop)"/>
+  <g stroke-linejoin="round" stroke-linecap="round"><g transform="translate(69 98)">
+    <g transform="translate(0 0)">
+      <path d="M-39-11v14L0 20 39 3v-14L0 6Z" fill="url(#edge)" stroke="#3687dd"/>
+      <path d="M0 6v14L39 3v-14Z" fill="#184388"/>
+      <path d="M-39-11L0-29 39-11 0 7Z" fill="url(#face)" stroke="#c0edff" stroke-width="1.4"/>
+      <path d="M-31-1l14 6" stroke="#143974" stroke-width="3.2"/>
+      <circle cx="30" cy="0" r="2.25" fill="#7dffe2"/><circle cx="23" cy="3" r="1.9" fill="#90caff"/>
+    </g>
+<g transform="translate(0 -21)">
+      <path d="M-39-11v14L0 20 39 3v-14L0 6Z" fill="url(#edge)" stroke="#3687dd"/>
+      <path d="M0 6v14L39 3v-14Z" fill="#184388"/>
+      <path d="M-39-11L0-29 39-11 0 7Z" fill="url(#face)" stroke="#c0edff" stroke-width="1.4"/>
+      <path d="M-31-1l14 6" stroke="#143974" stroke-width="3.2"/>
+      <circle cx="30" cy="0" r="2.25" fill="#7dffe2"/><circle cx="23" cy="3" r="1.9" fill="#90caff"/>
+    </g>
+<g transform="translate(0 -42)">
+      <path d="M-39-11v14L0 20 39 3v-14L0 6Z" fill="url(#edge)" stroke="#3687dd"/>
+      <path d="M0 6v14L39 3v-14Z" fill="#184388"/>
+      <path d="M-39-11L0-29 39-11 0 7Z" fill="url(#face)" stroke="#c0edff" stroke-width="1.4"/>
+      <path d="M-31-1l14 6" stroke="#143974" stroke-width="3.2"/>
+      <circle cx="30" cy="0" r="2.25" fill="#7dffe2"/><circle cx="23" cy="3" r="1.9" fill="#90caff"/>
+    </g>
+  </g>
+  <path d="M28 54l27 11v32L28 85Z" fill="#12316e" opacity=".8"/>
+  <path d="M15 65h15l6-11 10 30 10-23 8 14h14l8-16 10 28 7-17h19" fill="none" stroke="#0e2659" stroke-width="6" opacity=".53"/>
+  <path d="M15 65h15l6-11 10 30 10-23 8 14h14l8-16 10 28 7-17h19" fill="none" stroke="#77ffde" stroke-width="3.5"/>
+  <path class="signal" d="M15 65h15l6-11 10 30 10-23 8 14h14l8-16 10 28 7-17h19" fill="none" stroke="#fff" stroke-width="2" stroke-dasharray="15 85" pathLength="100"/></g>
+  <g transform="translate(147 0)">
+    <text y="52" fill="#fff" font-size="23" font-weight="700" letter-spacing="-.55">Go Log Monitor</text>
+    <text y="78" fill="#edeaf9" font-size="16">Thu thập và cảnh báo log</text>
+    <text y="111" fill="#81daff" font-size="14.5" font-weight="600">Go · NATS JetStream · MySQL</text>
+  </g>
+  <path d="M371 40l11-11m-11 0h11v11" fill="none" stroke="#81daff" stroke-width="2.15" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+</svg>
