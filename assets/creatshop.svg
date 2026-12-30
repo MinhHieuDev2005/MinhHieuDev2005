@@ -11,26 +11,48 @@
 </defs>
 <style>
  text{font-family:Arial,"Liberation Sans",sans-serif}
- @media (prefers-reduced-motion: no-preference){
-   .shine{animation:sparkle 3.6s ease-in-out infinite alternate}
-   .signal{animation:signal 3.5s ease-in-out infinite}
+ @media (prefers-reduced-motion:no-preference){
+    .shine{animation:sparkle 1.35s ease-in-out 0s infinite alternate}
+    .orbit{animation:orbit 9s linear 0s infinite}
+    .edge{animation:trace 6.2s linear 0s infinite}
  }
- @keyframes sparkle{from{opacity:.32}to{opacity:1}}
- @keyframes signal{0%{stroke-dashoffset:100}50%,100%{stroke-dashoffset:0}}
+ @keyframes sparkle{from{opacity:.2}to{opacity:1}}
+ @keyframes orbit{to{stroke-dashoffset:-130}}
+ @keyframes trace{from{stroke-dashoffset:18}to{stroke-dashoffset:-82}}
+  @media (prefers-reduced-motion:no-preference) {
+    .shoe{transform-origin:71px 82px;animation:jump 2.85s infinite}
+    .ground{transform-origin:71px 117px;animation:footfall 2.85s infinite}
+    .streak{animation:streak 2.85s infinite}
+    .dust{animation:land 2.85s infinite;transform-origin:75px 115px}
+  }
+  @keyframes jump{
+    0%,12%,100%{transform:translate(-2px,2px) rotate(0deg)}
+    19%{transform:translate(-6px,4px) rotate(15deg);animation-timing-function:cubic-bezier(.1,.6,.36,1)}
+    44%{transform:translate(7px,-19px) rotate(-13deg);animation-timing-function:ease-in}
+    66%{transform:translate(6px,1px) rotate(10deg)}
+    71%{transform:translate(5px,1px) scale(1.025,.93)}
+    84%{transform:translate(1px,-4px) rotate(-4deg)}
+  }
+  @keyframes footfall {0%,18%,69%,100%{transform:scaleX(1);opacity:1}44%{transform:scaleX(.61);opacity:.4}}
+  @keyframes streak {0%,17%,55%,100%{opacity:0;transform:translate(0,6px)}25%{opacity:1}54%{opacity:0;transform:translate(-27px,9px)}}
+  @keyframes land {0%,65%,93%,100%{opacity:0;transform:scale(.1)}66%{opacity:1;transform:scale(.51)}90%{opacity:0;transform:scale(1.16)}}
 </style>
 <g clip-path="url(#trim)">
   <rect width="406" height="142" fill="url(#back)"/>
   <g fill="none" stroke="#c6a1ff">
     <circle cx="70" cy="73" r="86" opacity=".08"/>
     <circle cx="70" cy="73" r="66" opacity=".12"/>
-    <ellipse cx="70" cy="73" rx="84" ry="29" transform="rotate(-30 70 73)" opacity=".18" stroke-dasharray="2.5 4"/>
+    <ellipse cx="70" cy="73" rx="84" ry="29" class="orbit" transform="rotate(-30 70 73)" opacity=".40" stroke-dasharray="2.5 4"/>
   </g>
   <g fill="#c6a1ff" class="shine">
     <circle cx="40" cy="26" r="1.7"/><circle cx="123" cy="91" r="1.7"/><circle cx="96" cy="22" r="1"/>
     <path d="M21 41q.6 5 5 5q-4.4.1-5 5q-.6-5-5-5q4-.1 5-5M116 26q.6 6 6 6q-5.4.1-6 6q-.6-6-6-6q5-.1 6-6M31 104q.6 5 5 5q-4.4.1-5 5q-.6-5-5-5q4-.1 5-5"/>
   </g>
-  <ellipse cx="71" cy="117" rx="52" ry="11" fill="url(#drop)"/>
-  <g stroke-linejoin="round" stroke-linecap="round"><g transform="rotate(-16 71 76)">
+  <ellipse class="ground" cx="71" cy="117" rx="52" ry="11" fill="url(#drop)"/>
+  <g stroke-linejoin="round" stroke-linecap="round"><g stroke="#dab1ff" stroke-width="3" fill="none" opacity="0" class="streak">
+      <path d="M21 72l30-12m-22 1 21-9M23 82l20-8"/>
+    </g>
+    <g class="shoe"><g transform="rotate(-16 71 76)">
     <path d="M22 80l2-12 13-29q4-4 9 .5l3 12q3 5 14 3l9-10 8 1 1 13 11 17 21 8q8 2 8 13v5Q99 112 71 101L52 94H23q-5-6-1-14" fill="url(#shade)" stroke="#c9b1ff" stroke-width="1.6"/>
     <path d="M26 71l9-26 5 12q8 12 21 6l14-11 13 23-10 6-30-9Z" fill="url(#white)"/>
     <path d="M23 81l3-14q19-2 34 19l-4 6Z" fill="url(#edge)"/>
@@ -44,6 +66,8 @@
     <path d="M25 87h15m31-29 7-2m-4 9 8-3m-4 9 8-3" fill="none" stroke="white" stroke-width="3.5"/>
     <path d="M35 47l-4-8 4-5 6 6M49 70q13 5 15 12" stroke="#ffcc84" stroke-width="4" fill="none"/>
   </g></g>
+    <path d="M20 117l17-2m72-3 15-3M25 111l10 1m74 6 21 1" fill="none" stroke="#ffdc9b" stroke-width="2" opacity="0" class="dust"/></g>
+  <rect x="4" y="4" width="398" height="134" rx="14" fill="none" stroke="#c6a1ff" opacity=".72" stroke-width="1.8" class="edge" pathLength="100" stroke-dasharray="8 92" stroke-linecap="round"/>
   <g transform="translate(147 0)">
     <text y="52" fill="#fff" font-size="23" font-weight="700" letter-spacing="-.55">CreaTShop</text>
     <text y="78" fill="#edeaf9" font-size="16">Tìm giày theo ngữ nghĩa</text>

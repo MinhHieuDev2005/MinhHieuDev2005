@@ -11,26 +11,38 @@
 </defs>
 <style>
  text{font-family:Arial,"Liberation Sans",sans-serif}
- @media (prefers-reduced-motion: no-preference){
-   .shine{animation:sparkle 3.6s ease-in-out infinite alternate}
-   .signal{animation:signal 3.5s ease-in-out infinite}
+ @media (prefers-reduced-motion:no-preference){
+    .shine{animation:sparkle 1.35s ease-in-out -0.88s infinite alternate}
+    .orbit{animation:orbit 9s linear -4s infinite}
+    .edge{animation:trace 6.2s linear -3.1s infinite}
  }
- @keyframes sparkle{from{opacity:.32}to{opacity:1}}
- @keyframes signal{0%{stroke-dashoffset:100}50%,100%{stroke-dashoffset:0}}
+ @keyframes sparkle{from{opacity:.2}to{opacity:1}}
+ @keyframes orbit{to{stroke-dashoffset:-130}}
+ @keyframes trace{from{stroke-dashoffset:18}to{stroke-dashoffset:-82}}
+  @media (prefers-reduced-motion:no-preference) {
+    .ticket{animation:ticket 4.6s ease-in-out infinite -1.2s;transform-origin:65px 70px}
+    .badge{animation:approve 4.6s infinite -1.2s;transform-origin:85px 88px}
+    .tick{stroke-dasharray:100;animation:check 4.6s ease-in-out infinite -1.2s}
+    .rays{animation:burst 4.6s ease-out infinite -1.2s;transform-origin:85px 88px}
+  }
+  @keyframes ticket{0%,100%{transform:translate(-3px,-2px) rotate(-8deg)}30%{transform:translate(4px,-7px) rotate(7deg)}43%{transform:translate(0,3px)}58%,78%{transform:translate(0,0)}}
+  @keyframes approve{0%,20%,100%{transform:translate(6px,4px) scale(0);opacity:0}32%{transform:translate(2px,-5px) scale(1.23);opacity:1}41%{transform:scale(.9)}48%,88%{transform:scale(1);opacity:1}93%{transform:scale(.95);opacity:.8}}
+  @keyframes check{0%,39%,100%{stroke-dashoffset:100}56%,92%{stroke-dashoffset:0}}
+  @keyframes burst{0%,40%,69%,100%{opacity:0;transform:scale(.65)}42%{opacity:1}67%{opacity:0;transform:scale(1.35)}}
 </style>
 <g clip-path="url(#trim)">
   <rect width="406" height="142" fill="url(#back)"/>
   <g fill="none" stroke="#ffbd90">
     <circle cx="70" cy="73" r="86" opacity=".08"/>
     <circle cx="70" cy="73" r="66" opacity=".12"/>
-    <ellipse cx="70" cy="73" rx="84" ry="29" transform="rotate(-30 70 73)" opacity=".18" stroke-dasharray="2.5 4"/>
+    <ellipse cx="70" cy="73" rx="84" ry="29" class="orbit" transform="rotate(-30 70 73)" opacity=".40" stroke-dasharray="2.5 4"/>
   </g>
   <g fill="#ffbd90" class="shine">
     <circle cx="40" cy="26" r="1.7"/><circle cx="123" cy="91" r="1.7"/><circle cx="96" cy="22" r="1"/>
     <path d="M21 41q.6 5 5 5q-4.4.1-5 5q-.6-5-5-5q4-.1 5-5M116 26q.6 6 6 6q-5.4.1-6 6q-.6-6-6-6q5-.1 6-6M31 104q.6 5 5 5q-4.4.1-5 5q-.6-5-5-5q4-.1 5-5"/>
   </g>
-  <ellipse cx="71" cy="117" rx="52" ry="11" fill="url(#drop)"/>
-  <g stroke-linejoin="round" stroke-linecap="round"><g transform="rotate(-15 70 73)">
+  <ellipse class="ground" cx="71" cy="117" rx="52" ry="11" fill="url(#drop)"/>
+  <g stroke-linejoin="round" stroke-linecap="round"><g class="ticket"><g transform="rotate(-15 70 73)">
     <path d="M35 41H106Q112 41 112 47V64C100 64 100 82 112 82V98Q112 104 106 104H35Q29 104 29 98V82C41 82 41 64 29 64V47Q29 41 35 41Z" fill="url(#edge)" stroke="#d84f45" stroke-width="2"/>
     <path d="M32 35H103Q109 35 109 41V58C97 58 97 76 109 76V92Q109 98 103 98H32Q26 98 26 92V76C38 76 38 58 26 58V41Q26 35 32 35Z" fill="url(#face)" stroke="#ffdfc1" stroke-width="2"/>
     <path d="M81 39v56" stroke-dasharray="3.5 5" stroke-width="2.8" stroke="#a44955"/>
@@ -38,9 +50,12 @@
     <path d="M39 50h28m-28 9h14" stroke="#b5464b" stroke-width="4"/>
     <path d="M39 78h29m-29 8h17" stroke="#ffd6bd" stroke-width="4"/>
   </g>
-  <circle cx="86" cy="91" r="24" fill="#922f4b"/>
+  </g>
+  <g class="badge"><circle cx="86" cy="91" r="24" fill="#922f4b"/>
   <circle cx="85" cy="88" r="22.3" fill="url(#shade)" stroke="#ffde91" stroke-width="2.4"/>
-  <path d="M75 88l7 7 14-15" fill="none" stroke="#fff0b5" stroke-width="5"/></g>
+  <path class="tick" pathLength="100" d="M75 88l7 7 14-15" fill="none" stroke="#fff0b5" stroke-width="5"/></g>
+  <path class="rays" opacity="0" d="M85 58v-7M85 118v7M55 88h-7M115 88h7M64 67l-6-6m48 48 6 6m-48-6-6 6m48-48 6-6" fill="none" stroke="#ffefa2" stroke-width="3"/></g>
+  <rect x="4" y="4" width="398" height="134" rx="14" fill="none" stroke="#ffbd90" opacity=".72" stroke-width="1.8" class="edge" pathLength="100" stroke-dasharray="8 92" stroke-linecap="round"/>
   <g transform="translate(147 0)">
     <text y="52" fill="#fff" font-size="20.75" font-weight="700" letter-spacing="-.55">Smart Service Desk</text>
     <text y="78" fill="#edeaf9" font-size="16">Hỗ trợ kỹ thuật phòng máy</text>

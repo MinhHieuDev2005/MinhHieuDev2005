@@ -6,6 +6,10 @@ Mình làm backend bằng Java tại **Viettel Telecom**, Hà Nội. Trước đ
 
 🏆 **Giải Nhất PROCON Quốc gia 2025** · Giải Nhất ICPC cấp trường 2026 tại Đại học Công nghiệp Hà Nội.
 
+<p align="center">
+  <a href="https://minhhieudev2005.vercel.app/#stack"><img src="./assets/stack.svg" width="100%" alt="Java · Spring Boot · MySQL · Redis · Docker · Kubernetes · Git · PostgreSQL"></a>
+</p>
+
 ## Dự án nổi bật
 
 <p align="center">
@@ -53,7 +57,9 @@ Khi nhập danh sách thành viên, mình kiểm tra xem ô ngày sinh có phả
 
 </details>
 
----
+<p align="center">
+  <a href="https://minhhieudev2005.vercel.app/"><img src="./assets/night-run.svg" width="100%" alt="Mèo chạy qua thành phố và nhặt sao · Xem portfolio của Minh Hiểu"></a>
+</p>
 
 <p align="center">
   <a href="https://minhhieudev2005.vercel.app/"><strong>Portfolio ↗</strong></a> &nbsp; · &nbsp;
